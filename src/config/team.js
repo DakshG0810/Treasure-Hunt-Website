@@ -1,0 +1,17 @@
+export const TEAMS = [
+    { id: "tigers", name: "Tigers" },
+    { id: "falcons", name: "Falcons" },
+    { id: "wolves", name: "Wolves" },
+    { id: "panthers", name: "Panthers" },
+    { id: "cobras", name: "Cobras" },
+    { id: "eagles", name: "Eagles" },
+    { id: "sharks", name: "Sharks" },
+    { id: "lions", name: "Lions" },
+    { id: "rhinos", name: "Rhinos" },
+    { id: "hawks", name: "Hawks" },
+    { id: "dragons", name: "Dragons" },
+    { id: "jaguars", name: "Jaguars" },
+    { id: "bulls", name: "Bulls" },
+    { id: "leopards", name: "Leopards" },
+    { id: "phoenix", name: "Phoenix" },
+  ];
