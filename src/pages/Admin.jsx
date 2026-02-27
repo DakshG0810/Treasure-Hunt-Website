@@ -30,11 +30,11 @@ function Admin() {
     <div style={styles.container}>
       <div style={styles.header}>
         <h1 style={styles.title}>
-          🎯 TREASURE HUNT CONTROL CENTER
+          TEAM STATUS
         </h1>
 
         <button style={styles.restartButton} onClick={handleRestart}>
-          🔁 Restart Game
+          Restart Game
         </button>
       </div>
 
